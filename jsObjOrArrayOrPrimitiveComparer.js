@@ -66,4 +66,4 @@ function comparer(k, u) {
     }
 }
 
-console.log(comparer([[[2, 3, 5], [3, 4], { a: 23, c: 4 }]], [[[2, 3, 5], [3, 4], { a: 23, c: 4 }]]));
+console.log(comparer([[[null], [3, 4], { null: 'kk'}]], [[[null], [3, 4], {null: 'kk'}]]));
